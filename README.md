@@ -1,5 +1,5 @@
 
-# 💫 About Me:
+#  About Me:
 <br><br>🔭 I’m currently working on web and AI-based projects  <br>🤝 I’m looking to collaborate on AI, web development, and open-source projects  <br>🆘 I’m looking for help with advanced AI and system design  <br>🌱 I’m currently learning Machine Learning and backend development  <br>💬 Ask me about Python, Java, JavaScript, React, and Flask  <br>⚡ Fun fact: I love building real-world projects and learning new tech every day
 
 
